@@ -1,0 +1,91 @@
+•	{
+    Margin: 0;
+    Padding: 0;
+    Box-sizing: border-box;
+}
+
+Body {
+    Font-family: Arial, sans-serif;
+    Background: #f5f7fa;
+    Color: #333;
+}
+
+.container {
+    Width: 85%;
+    Margin: auto;
+}
+
+Header {
+    Background: #002b5c;
+    Color: white;
+    Text-align: center;
+    Padding: 30px 0;
+}
+
+Nav {
+    Background: #00509e;
+    Text-align: center;
+    Padding: 14px;
+}
+
+Nav a {
+    Color: white;
+    Text-decoration: none;
+    Margin: 0 18px;
+    Font-weight: bold;
+}
+
+.hero {
+    Background: white;
+    Text-align: center;
+    Padding: 70px 20px;
+}
+
+.hero h2 {
+    Font-size: 34px;
+    Margin-bottom: 15px;
+}
+
+.hero p {
+    Max-width: 700px;
+    Margin: auto;
+    Margin-bottom: 20px;
+}
+
+.btn {
+    Background: #002b5c;
+    Color: white;
+    Padding: 12px 22px;
+    Border: none;
+    Cursor: pointer;
+}
+
+.about {
+    Text-align: center;
+    Padding: 40px 0;
+}
+
+.features,
+.courses {
+    Display: flex;
+    Flex-wrap: wrap;
+    Justify-content: center;
+    Gap: 20px;
+    Padding-bottom: 40px;
+}
+
+.card,
+.course-card {
+    Background: white;
+    Width: 250px;
+    Padding: 25px;
+    Text-align: center;
+    Box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+Footer {
+    Background: #002b5c;
+    Color: white;
+    Text-align: center;
+    Padding: 15px;
+}
